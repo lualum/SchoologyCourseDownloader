@@ -1,0 +1,4 @@
+.env
+.venv
+schoology_downloads
+.DS_Store
